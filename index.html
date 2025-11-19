@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>胡培淇的个人网站</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;max-width:900px;margin:40px auto;padding:0 16px;line-height:1.6}
+    header{border-bottom:1px solid #eee;padding-bottom:12px;margin-bottom:20px}
+    h1{margin:0}
+    nav a{margin-right:12px}
+    footer{margin-top:40px;color:#666;font-size:0.9em;border-top:1px solid #eee;padding-top:12px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>胡培淇</h1>
+    <p>记录学习、志愿与生活的小站 ✨</p>
+    <nav>
+      <a href="/">首页</a>
+      <a href="/about.html">关于我</a>
+      <a href="/notes.html">笔记</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>欢迎！</h2>
+    <p>你好，这是我的第一篇站内公告 — 我会把学习笔记、实践记录放在这里。</p>
+  </main>
+
+  <footer>
+    © <span id="year"></span> 胡培淇
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
